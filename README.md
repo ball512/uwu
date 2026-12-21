@@ -1,17 +1,14 @@
-# For my Schatzi
+# For Bartosch, with love
 
-A small static Valentine’s website from Yuki to Bartosch. It uses plain HTML, CSS, and JavaScript, so it has no app server, build step, or secret keys. After it is published, GitHub Pages serves it independently of Yuki’s computer.
+A small Valentine website from Yuki to Bartosch. It is a static site built with HTML and CSS, so it needs no server, build step, or secret keys.
 
-## Publish on GitHub Pages
+## Pages
 
-1. Push this repository to GitHub.
-2. In the repository, open **Settings → Pages** and set the source to **GitHub Actions**.
-3. Push to `main` (or run **Publish Valentine website** from the Actions tab). The workflow publishes the site and shows its address in the deployment details.
+- `index.html` is the Valentine landing page.
+- `when-we-met.html` remembers 31 October 2026 at Out of the Brew, 3 Shing Hing St, Central, Hong Kong Island, Hong Kong. Its map and directions use Google Maps.
 
-The site is already set up for this repository’s root directory. GitHub Pages keeps the published copy online when your computer is off.
+## Publish with GitHub Pages
 
-## The shared game
+The included GitHub Actions workflow publishes the site whenever changes are pushed to `main`. To turn it on, push this repository to GitHub and choose **Settings → Pages → Build and deployment → GitHub Actions**. You can also start a publish from the repository’s **Actions** tab.
 
-The tic-tac-toe board is encoded in its link. Take a turn, choose **Copy game link**, and send the link in your usual chat. The other person opens it, makes their move, then sends their updated link back. No account or real-time server is needed.
-
-The Valentine countdown uses the `Europe/Berlin` timezone. Coupon redemption copies a short message to share; it does not send anything automatically.
+GitHub Pages provides the public URL after the first successful deployment. Each later push to `main` publishes the updated site.

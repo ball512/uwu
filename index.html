@@ -3,179 +3,59 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#160e1b" />
-    <meta name="description" content="A little Valentine’s Day surprise from Yuki to her Schatzi." />
-    <title>For my Schatzi · Yuki ♥ Bartosch</title>
+    <meta name="theme-color" content="#090808" />
+    <meta name="description" content="A Valentine made with love for Bartosch, from Yuki." />
+    <title>For Bartosch, with love · Yuki</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
-    <script src="app.js" defer></script>
   </head>
   <body>
-    <div class="ambient ambient-one" aria-hidden="true"></div>
-    <div class="ambient ambient-two" aria-hidden="true"></div>
-    <div class="floating-hearts" aria-hidden="true">
-      <span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span>
-    </div>
-
-    <header class="topbar">
-      <a class="brand" href="#countdown" aria-label="Yuki and Bartosch, start">
-        <span class="brand-mark">Y<span>♥</span>B</span>
-        <span class="brand-copy">A little thing for<br /><strong>mein Schatzi</strong></span>
-      </a>
-      <div class="top-note"><span class="live-dot"></span> MADE WITH LOVE, FROM YUKI</div>
-      <div class="chapter-count"><span id="chapter-current">01</span><span class="chapter-divider">/</span>08</div>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Yuki and Bartosch, home">Y<span>♥</span>B</a>
+      <span class="header-note">A VALENTINE, FROM YUKI</span>
+      <a class="header-link" href="when-we-met.html">OUR STORY <span aria-hidden="true">↗</span></a>
     </header>
 
-    <nav class="chapter-nav" aria-label="Pages">
-      <a href="#countdown" data-nav="countdown" aria-label="Page 1: Countdown"><span>01</span></a>
-      <a href="#question" data-nav="question" aria-label="Page 2: The question"><span>02</span></a>
-      <a href="#letter" data-nav="letter" aria-label="Page 3: Love letter"><span>03</span></a>
-      <a href="#reasons" data-nav="reasons" aria-label="Page 4: Reasons"><span>04</span></a>
-      <a href="#kisses" data-nav="kisses" aria-label="Page 5: Kiss-o-meter"><span>05</span></a>
-      <a href="#date" data-nav="date" aria-label="Page 6: Date picker"><span>06</span></a>
-      <a href="#coupons" data-nav="coupons" aria-label="Page 7: Love coupons"><span>07</span></a>
-      <a href="#game" data-nav="game" aria-label="Page 8: Our game"><span>08</span></a>
-    </nav>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-mark">✳</span> A LITTLE LOVE NOTE FOR BARTOSCH</p>
+          <h1 id="hero-title">To my<br /><em>favorite</em><br />person.</h1>
+          <p class="hero-intro">For every mile between us, and every moment that brings us closer. Happy Valentine’s Day, mein Schatzi.</p>
+          <a class="button" href="when-we-met.html">The day our story began <span aria-hidden="true">↗</span></a>
+          <div class="signature"><span class="signature-line"></span><span>all my love,</span><strong>Yuki <i>♥</i></strong></div>
+        </div>
 
-    <main id="main-content">
-      <section class="page active" id="countdown" aria-labelledby="countdown-title">
-        <div class="page-kicker"><span class="kicker-icon">✳</span> A LITTLE SURPRISE FOR BARTOSCH</div>
-        <div class="hero-layout">
-          <div class="hero-copy">
-            <p class="eyebrow">DISTANCE LOOKS GOOD ON US</p>
-            <h1 id="countdown-title">For my<br /><em>favorite</em> person.</h1>
-            <p class="intro">A few little things for you, mein Schatzi. Made with love from wherever I am to wherever you are.</p>
-            <a class="button button-primary" href="#question">Come on in <span aria-hidden="true">↗</span></a>
+        <div class="hero-art" aria-label="A small keepsake for Yuki and Bartosch">
+          <div class="art-halo" aria-hidden="true"></div>
+          <div class="art-frame">
+            <div class="frame-top"><span>YUKI + BARTOSCH</span><span>№ 01</span></div>
+            <div class="heart-drawing" aria-hidden="true"><span>♥</span></div>
+            <div class="frame-caption"><span>somewhere between<br />here and always</span><span class="caption-star">✦</span></div>
+            <div class="frame-stamp" aria-hidden="true">Y <b>♥</b> B</div>
           </div>
-          <div class="countdown-card">
-            <div class="card-sparkle" aria-hidden="true">✦</div>
-            <div class="countdown-topline"><span class="tiny-heart">♥</span> NEXT VALENTINE’S DAY</div>
-            <p class="countdown-date" id="valentine-date">14 February</p>
-            <div class="timer" aria-label="Countdown to Valentine's Day in Germany">
-              <div><strong id="days">000</strong><span>days</span></div>
-              <i>:</i>
-              <div><strong id="hours">00</strong><span>hours</span></div>
-              <i>:</i>
-              <div><strong id="minutes">00</strong><span>mins</span></div>
-              <i>:</i>
-              <div><strong id="seconds">00</strong><span>secs</span></div>
-            </div>
-            <div class="timezone"><span class="timezone-dot"></span> Counting down in Germany · Europe/Berlin</div>
-            <div class="postmark" aria-hidden="true">♥<span>ALWAYS<br />YOURS</span></div>
-          </div>
+          <span class="orbit-label orbit-label-top">MADE WITH LOVE</span>
+          <span class="orbit-label orbit-label-bottom">FROM YUKI TO BARTOSCH</span>
+          <span class="tiny-star star-one" aria-hidden="true">✦</span>
+          <span class="tiny-star star-two" aria-hidden="true">✧</span>
         </div>
-        <div class="page-footnote"><span>01</span><span>THE DISTANCE IS NO MATCH FOR US</span><span>♥</span></div>
+
+        <div class="hero-index"><span>01</span><span class="index-rule"></span><span>02</span></div>
       </section>
 
-      <section class="page" id="question" aria-labelledby="question-title" hidden>
-        <div class="page-kicker"><span class="kicker-icon">♡</span> ONE VERY IMPORTANT QUESTION</div>
-        <div class="center-stage">
-          <div class="question-art" aria-hidden="true"><span class="orbit orbit-a"></span><span class="orbit orbit-b"></span><span class="big-heart">♥</span><span class="orbit-star star-a">✦</span><span class="orbit-star star-b">✧</span></div>
-          <p class="eyebrow">HEY, BARTOSCH...</p>
-          <h1 id="question-title">Will you be<br />my <em>Valentine?</em></h1>
-          <p class="subcopy">It’s a long-distance date. You, me, and a very good video call. 🥂</p>
-          <div class="answer-actions" id="answer-actions">
-            <button class="button button-primary" id="yes-button" type="button">Yes, mein Schatzi! <span>♥</span></button>
-            <button class="button button-quiet no-button" id="no-button" type="button">No <span>↗</span></button>
-          </div>
-          <p class="answer-result" id="answer-result" aria-live="polite"></p>
-          <span class="tiny-caption">P.S. One of these buttons is feeling a little shy.</span>
-        </div>
-        <div class="page-footnote"><span>02</span><span>THERE’S ONLY ONE RIGHT ANSWER 😉</span><span>♥</span></div>
-      </section>
-
-      <section class="page" id="letter" aria-labelledby="letter-title" hidden>
-        <div class="page-kicker"><span class="kicker-icon">✉</span> SOMETHING JUST FOR YOU</div>
-        <div class="letter-layout">
-          <div class="letter-copy">
-            <p class="eyebrow">DELIVERED ACROSS THE MILES</p>
-            <h1 id="letter-title">A little note<br /><em>from me to you.</em></h1>
-            <p class="subcopy">Tap the envelope. It’s very light, but it’s carrying a lot of love.</p>
-          </div>
-          <div class="letter-wrap">
-            <button class="envelope" id="envelope-button" type="button" aria-expanded="false" aria-controls="letter-message" aria-label="Open Yuki's love letter">
-              <span class="envelope-letter" aria-hidden="true"><span>♥</span></span>
-              <span class="envelope-back" aria-hidden="true"></span>
-              <span class="envelope-flap" aria-hidden="true"></span>
-              <span class="envelope-front" aria-hidden="true"></span>
-              <span class="envelope-seal" aria-hidden="true">Y<span>♥</span>B</span>
-            </button>
-            <p class="tap-hint" id="letter-hint">TAP TO OPEN <span>↓</span></p>
-            <div class="letter-message" id="letter-message" hidden>
-              <p class="letter-greeting">To my favorite person,</p>
-              <p>Even with all these miles, you still feel like home. I’d choose you in every timezone, every day.</p>
-              <p class="letter-signoff">Ich hab dich lieb, mein Schatzi.<br /><span>— Yuki ♥</span></p>
-            </div>
-          </div>
-        </div>
-        <div class="page-footnote"><span>03</span><span>SENT WITH ALL MY LOVE</span><span>♥</span></div>
-      </section>
-
-      <section class="page" id="reasons" aria-labelledby="reasons-title" hidden>
-        <div class="page-kicker"><span class="kicker-icon">✧</span> FOUR LITTLE REMINDERS</div>
-        <div class="section-heading">
-          <div><p class="eyebrow">THE SHORT VERSION</p><h1 id="reasons-title">Reasons I <em>love you.</em></h1></div>
-          <p class="subcopy">Tap each card. Yes, there are more than four.</p>
-        </div>
-        <div class="reason-grid">
-          <button class="reason-card" type="button" aria-pressed="false"><span class="reason-inner"><span class="reason-front"><small>REASON 01</small><span class="reason-glyph">☾</span><b>Tap to find out</b></span><span class="reason-back"><small>REASON 01</small><b>You make ordinary days feel like ours.</b><span>♥</span></span></span></button>
-          <button class="reason-card" type="button" aria-pressed="false"><span class="reason-inner"><span class="reason-front"><small>REASON 02</small><span class="reason-glyph">♫</span><b>Tap to find out</b></span><span class="reason-back"><small>REASON 02</small><b>Your laugh travels further than any call.</b><span>♥</span></span></span></button>
-          <button class="reason-card" type="button" aria-pressed="false"><span class="reason-inner"><span class="reason-front"><small>REASON 03</small><span class="reason-glyph">✈</span><b>Tap to find out</b></span><span class="reason-back"><small>REASON 03</small><b>With you, the distance feels temporary.</b><span>♥</span></span></span></button>
-          <button class="reason-card" type="button" aria-pressed="false"><span class="reason-inner"><span class="reason-front"><small>REASON 04</small><span class="reason-glyph">✉</span><b>Tap to find out</b></span><span class="reason-back"><small>REASON 04</small><b>You’re still my favorite notification.</b><span>♥</span></span></span></button>
-        </div>
-        <div class="page-footnote"><span>04</span><span>AND ABOUT A MILLION MORE</span><span>♥</span></div>
-      </section>
-
-      <section class="page" id="kisses" aria-labelledby="kisses-title" hidden>
-        <div class="page-kicker"><span class="kicker-icon">♥</span> INCOMING KISSES</div>
-        <div class="kiss-layout">
-          <div class="kiss-copy"><p class="eyebrow">A VERY SCIENTIFIC MEASUREMENT</p><h1 id="kisses-title">Kiss-o-<em>meter.</em></h1><p class="subcopy">Drag the little slider to receive a kiss from me. The signal is excellent today.</p></div>
-          <div class="meter-card">
-            <div class="meter-display"><div class="meter-sparkles" aria-hidden="true">✦ <span>✧</span> ✦</div><div class="meter-kiss" id="meter-kiss" aria-hidden="true">💋</div><strong id="kiss-value">0%</strong><span id="kiss-message">waiting for your signal</span></div>
-            <label class="range-label" for="kiss-range"><span>just a peck</span><span>all the kisses</span></label>
-            <input id="kiss-range" type="range" min="0" max="100" value="0" aria-label="Kiss-o-meter amount" />
-            <div class="meter-footer"><span>YUKI</span><span class="signal-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>TO BARTOSCH</span></div>
-          </div>
-        </div>
-        <div class="page-footnote"><span>05</span><span>100% ACCURATE, 100% YOURS</span><span>♥</span></div>
-      </section>
-
-      <section class="page" id="date" aria-labelledby="date-title" hidden>
-        <div class="page-kicker"><span class="kicker-icon">✷</span> OUR NEXT LITTLE ADVENTURE</div>
-        <div class="date-layout">
-          <div class="date-copy"><p class="eyebrow">NO FLIGHTS REQUIRED</p><h1 id="date-title">Pick our<br /><em>next date.</em></h1><p class="subcopy">Press for a long-distance date idea we can do together, from anywhere.</p><button class="button button-primary" id="date-button" type="button">Surprise us <span>↻</span></button></div>
-          <div class="date-card" id="date-card" aria-live="polite"><div class="date-card-top"><span>YUKI + BARTOSCH</span><span class="date-number" id="date-number">DATE 01</span></div><div class="date-art" id="date-art" aria-hidden="true">☾</div><p class="date-label">YOUR LITTLE PLAN</p><h2 id="date-idea">Same sky, same time</h2><p id="date-description">Pick a cozy hour, step outside, and show each other the sky on video.</p><div class="date-card-foot"><span>ANYWHERE IS CLOSE ENOUGH</span><span>♥</span></div></div>
-        </div>
-        <div class="page-footnote"><span>06</span><span>JUST ADD YOU, ME & WI-FI</span><span>♥</span></div>
-      </section>
-
-      <section class="page" id="coupons" aria-labelledby="coupons-title" hidden>
-        <div class="page-kicker"><span class="kicker-icon">🎟</span> GOOD FOR THE NEXT TIME WE MISS EACH OTHER</div>
-        <div class="section-heading coupon-heading"><div><p class="eyebrow">A LITTLE SOMETHING TO CASH IN</p><h1 id="coupons-title">Love <em>coupons.</em></h1></div><p class="subcopy">Redeem one, then send the message to your favorite person.</p></div>
-        <div class="coupon-grid">
-          <article class="coupon"><div class="coupon-icon">☾</div><div class="coupon-info"><small>GOOD FOR ONE</small><h2>Your pick: our next movie date</h2><p>Snacks, blanket, video call included.</p></div><button class="redeem-button" type="button" data-coupon="movie" data-title="Your pick: our next movie date">REDEEM <span>↗</span></button></article>
-          <article class="coupon"><div class="coupon-icon">♫</div><div class="coupon-info"><small>GOOD FOR ONE</small><h2>A just-because voice note</h2><p>From me, whenever you need one.</p></div><button class="redeem-button" type="button" data-coupon="voice" data-title="A just-because voice note">REDEEM <span>↗</span></button></article>
-          <article class="coupon"><div class="coupon-icon">☕</div><div class="coupon-info"><small>GOOD FOR ONE</small><h2>Slow morning call</h2><p>No plans. Just you and me waking up.</p></div><button class="redeem-button" type="button" data-coupon="morning" data-title="A slow morning call">REDEEM <span>↗</span></button></article>
-          <article class="coupon"><div class="coupon-icon">✿</div><div class="coupon-info"><small>GOOD FOR ONE</small><h2>Tell-me-everything call</h2><p>Your stories get the whole evening.</p></div><button class="redeem-button" type="button" data-coupon="call" data-title="A tell-me-everything call">REDEEM <span>↗</span></button></article>
-        </div>
-        <p class="coupon-status" id="coupon-status" aria-live="polite"></p>
-        <div class="page-footnote"><span>07</span><span>REDEEM ANYTIME, FROM ANYWHERE</span><span>♥</span></div>
-      </section>
-
-      <section class="page" id="game" aria-labelledby="game-title" hidden>
-        <div class="page-kicker"><span class="kicker-icon">✦</span> LAST PAGE: GAME ON</div>
-        <div class="game-layout">
-          <div class="game-copy"><p class="eyebrow">A TINY TOURNAMENT FOR TWO</p><h1 id="game-title">Tic-tac-<em>toe, Schatzi.</em></h1><p class="subcopy">Take turns over chat: play a square, copy the link, and send it to the other player. No account needed.</p><div class="game-players"><span><b class="player-symbol symbol-yuki">♥</b> Yuki</span><i>vs.</i><span><b class="player-symbol symbol-bartosch">✦</b> Bartosch</span></div><p class="game-turn" id="game-turn" aria-live="polite">Yuki’s turn ♥</p><div class="game-actions"><button class="button button-primary" id="share-game" type="button">Copy game link <span>↗</span></button><button class="button button-quiet" id="new-game" type="button">New game <span>↻</span></button></div><p class="game-status" id="game-status" aria-live="polite">After each turn, send the updated link in your chat.</p></div>
-          <div class="game-board-wrap"><div class="board-topline"><span>THE LONG-DISTANCE CLASSIC</span><span>♥ ✦ ♥</span></div><div class="game-board" id="game-board" role="grid" aria-label="Tic-tac-toe board"></div><div class="board-footer"><span>BEST OF FOREVER</span><span>Y + B</span></div></div>
-        </div>
-        <div class="page-footnote"><span>08</span><span>THE WINNER GETS A VIRTUAL KISS</span><span>♥</span></div>
+      <section class="dedication" aria-label="A note for Bartosch">
+        <span class="dedication-heart" aria-hidden="true">♡</span>
+        <p>To Bartosch, <span>my favorite place to find my way back to.</span></p>
+        <span class="dedication-from">YUKI · WITH LOVE</span>
       </section>
     </main>
 
-    <footer class="page-controls" aria-label="Page controls">
-      <button class="page-control previous" id="previous-page" type="button"><span>←</span> BACK</button>
-      <div class="progress-track" aria-hidden="true"><span id="progress-fill"></span></div>
-      <button class="page-control next" id="next-page" type="button">NEXT <span>→</span></button>
+    <footer class="site-footer">
+      <span>YUKI <i>♥</i> BARTOSCH</span>
+      <span>MADE FOR YOU, AND ONLY YOU</span>
+      <a href="when-we-met.html">TURN THE PAGE <span aria-hidden="true">→</span></a>
     </footer>
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
   </body>
 </html>
