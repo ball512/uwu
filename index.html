@@ -21,10 +21,9 @@
     <main>
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-mark">✳</span> A LITTLE LOVE NOTE FOR BARTOSCH</p>
           <h1 id="hero-title">To my<br /><em>favorite</em><br />person.</h1>
           <p class="hero-intro">For every mile between us, and every moment that brings us closer. Happy Valentine’s Day, mein Schatzi.</p>
-          <a class="button" href="when-we-met.html">The day our story began <span aria-hidden="true">↗</span></a>
+          <a class="button" href="#valentine">Answer my question <span aria-hidden="true">↓</span></a>
           <div class="signature"><span class="signature-line"></span><span>all my love,</span><strong>Yuki <i>♥</i></strong></div>
         </div>
 
@@ -42,7 +41,48 @@
           <span class="tiny-star star-two" aria-hidden="true">✧</span>
         </div>
 
-        <div class="hero-index"><span>01</span><span class="index-rule"></span><span>02</span></div>
+      </section>
+
+      <section class="valentine" id="valentine" aria-labelledby="valentine-title">
+        <div class="floating-hearts" aria-hidden="true"><span>♥</span><span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span></div>
+        <div class="valentine-inner">
+          <h2 id="valentine-title">Will you be<br />my <em>Valentine?</em></h2>
+          <div class="answer-zone" role="group" aria-label="Choose your answer">
+            <button class="answer-yes" id="answer-yes" type="button">Yes, always <span aria-hidden="true">♥</span></button>
+            <button class="answer-no" id="answer-no" type="button">No</button>
+          </div>
+          <p class="answer-response" id="answer-response" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="love-note" aria-labelledby="letter-title">
+        <div class="section-heading">
+          <h2 id="letter-title">A letter, <em>just for you.</em></h2>
+          <p>Tap the envelope when you’re ready.</p>
+        </div>
+        <button class="letter" id="letter" type="button" aria-expanded="false" aria-controls="letter-message">
+          <span class="letter-seal" aria-hidden="true">♥</span>
+          <span class="letter-hint">OPEN YOUR LETTER <span aria-hidden="true">↓</span></span>
+        </button>
+        <div class="letter-message" id="letter-message" hidden>
+          <p class="letter-greeting">Mein Schatzi,</p>
+          <p>Even with all the miles between us, you make life feel warmer, softer, and a little more like home. I’m so grateful for every laugh, every small moment, and the story we’re making together.</p>
+          <p>Here’s to all the days still waiting for us. I love you, always.</p>
+          <p class="letter-signoff">All my love,<br /><span>Yuki ♥</span></p>
+        </div>
+      </section>
+
+      <section class="reasons" aria-labelledby="reasons-title">
+        <div class="section-heading">
+          <h2 id="reasons-title">Reasons I <em>love you.</em></h2>
+          <p>Turn each little card for a reason.</p>
+        </div>
+        <div class="reason-grid">
+          <button class="reason-card" type="button" aria-pressed="false"><span class="reason-card-inner"><span class="reason-front"><span>01</span><b>♡</b><small>TURN ME</small></span><span class="reason-back">You make me laugh, even on the longest days.</span></span></button>
+          <button class="reason-card" type="button" aria-pressed="false"><span class="reason-card-inner"><span class="reason-front"><span>02</span><b>♡</b><small>TURN ME</small></span><span class="reason-back">You make anywhere feel like home.</span></span></button>
+          <button class="reason-card" type="button" aria-pressed="false"><span class="reason-card-inner"><span class="reason-front"><span>03</span><b>♡</b><small>TURN ME</small></span><span class="reason-back">You’re kind in all the little ways that matter.</span></span></button>
+          <button class="reason-card" type="button" aria-pressed="false"><span class="reason-card-inner"><span class="reason-front"><span>04</span><b>♡</b><small>TURN ME</small></span><span class="reason-back">I get to be completely myself with you.</span></span></button>
+        </div>
       </section>
 
       <section class="dedication" aria-label="A note for Bartosch">
@@ -57,5 +97,6 @@
       <span>MADE FOR YOU, AND ONLY YOU</span>
       <a href="when-we-met.html">TURN THE PAGE <span aria-hidden="true">→</span></a>
     </footer>
+    <script src="valentine.js"></script>
   </body>
 </html>
