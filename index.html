@@ -2,100 +2,125 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#090808" />
-    <meta name="description" content="A Valentine made with love for Bartosch, from Yuki." />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#10090c" />
+    <meta name="description" content="A little story about Yuki and Bartosch, told one page at a time." />
     <title>For Bartosch, with love · Yuki</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="site-header">
-      <a class="wordmark" href="index.html" aria-label="Yuki and Bartosch, home">Y<span>♥</span>B</a>
-      <span class="header-note">A VALENTINE, FROM YUKI</span>
-      <a class="header-link" href="when-we-met.html">OUR STORY <span aria-hidden="true">↗</span></a>
+    <div class="heart-field" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <header class="page-chrome">
+      <button class="back-button" id="back-button" type="button" aria-label="Go to the previous page" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7 7-7-7 7-7" /></svg>
+        <span>Back</span>
+      </button>
     </header>
 
-    <main>
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <h1 id="hero-title">To my<br /><em>favorite</em><br />person.</h1>
-          <p class="hero-intro">For every mile between us, and every moment that brings us closer. Happy Valentine’s Day, mein Schatzi.</p>
-          <a class="button" href="#valentine">Answer my question <span aria-hidden="true">↓</span></a>
-          <div class="signature"><span class="signature-line"></span><span>all my love,</span><strong>Yuki <i>♥</i></strong></div>
+    <main class="storybook" id="storybook" aria-live="polite">
+      <section class="page page-home is-active" id="home" aria-labelledby="home-title">
+        <div class="home-art" aria-hidden="true"><span class="home-heart">♥</span><span class="home-orbit orbit-a"></span><span class="home-orbit orbit-b"></span></div>
+        <div class="page-content home-content">
+          <h1 id="home-title" tabindex="-1">A story<br />about <em>us.</em></h1>
+          <p>For Bartosch, with all my love.</p>
+          <button class="next-button" type="button" data-next>Begin our story <span aria-hidden="true">↗</span></button>
         </div>
-
-        <div class="hero-art" aria-label="A small keepsake for Yuki and Bartosch">
-          <div class="art-halo" aria-hidden="true"></div>
-          <div class="art-frame">
-            <div class="frame-top"><span>YUKI + BARTOSCH</span><span>№ 01</span></div>
-            <div class="heart-drawing" aria-hidden="true"><span>♥</span></div>
-            <div class="frame-caption"><span>somewhere between<br />here and always</span><span class="caption-star">✦</span></div>
-            <div class="frame-stamp" aria-hidden="true">Y <b>♥</b> B</div>
-          </div>
-          <span class="orbit-label orbit-label-top">MADE WITH LOVE</span>
-          <span class="orbit-label orbit-label-bottom">FROM YUKI TO BARTOSCH</span>
-          <span class="tiny-star star-one" aria-hidden="true">✦</span>
-          <span class="tiny-star star-two" aria-hidden="true">✧</span>
-        </div>
-
       </section>
 
-      <section class="valentine" id="valentine" aria-labelledby="valentine-title">
-        <div class="floating-hearts" aria-hidden="true"><span>♥</span><span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span></div>
-        <div class="valentine-inner">
-          <h2 id="valentine-title">Will you be<br />my <em>Valentine?</em></h2>
+      <section class="page" id="valentine" aria-labelledby="valentine-title" hidden>
+        <div class="page-content question-content">
+          <h2 id="valentine-title" tabindex="-1">Will you be<br />my <em>Valentine?</em></h2>
           <div class="answer-zone" role="group" aria-label="Choose your answer">
-            <button class="answer-yes" id="answer-yes" type="button">Yes, always <span aria-hidden="true">♥</span></button>
+            <button class="answer-yes" id="answer-yes" type="button">Yes, I will <span aria-hidden="true">♥</span></button>
             <button class="answer-no" id="answer-no" type="button">No</button>
           </div>
           <p class="answer-response" id="answer-response" aria-live="polite"></p>
         </div>
       </section>
 
-      <section class="love-note" aria-labelledby="letter-title">
-        <div class="section-heading">
-          <h2 id="letter-title">A letter, <em>just for you.</em></h2>
-          <p>Open the letter when you’re ready.</p>
-        </div>
-        <button class="letter" id="letter" type="button" aria-expanded="false" aria-controls="letter-message">
-          <span class="letter-seal" aria-hidden="true">♥</span>
-          <span class="letter-hint">OPEN YOUR LETTER <span aria-hidden="true">↓</span></span>
-        </button>
-        <div class="letter-message" id="letter-message" hidden>
-          <p class="letter-greeting">Mein Schatzi,</p>
-          <p>Even with all the miles between us, you make life feel warmer, softer, and a little more like home. I’m so grateful for every laugh, every small moment, and the story we’re making together.</p>
-          <p>Here’s to all the days still waiting for us. I love you, always.</p>
-          <p class="letter-signoff">All my love,<br /><span>Yuki ♥</span></p>
-        </div>
-      </section>
-
-      <section class="reasons" aria-labelledby="reasons-title">
-        <div class="section-heading">
-          <h2 id="reasons-title">Reasons I <em>love you.</em></h2>
-          <p>Turn each little card for a reason.</p>
-        </div>
-        <div class="reason-grid">
-          <button class="reason-card" type="button" aria-pressed="false" aria-label="Reveal a love note"><span class="reason-card-inner"><span class="reason-front"><b aria-hidden="true">♡</b><small>REVEAL A REASON</small></span><span class="reason-back">You make me laugh, even on the longest days.</span></span></button>
-          <button class="reason-card" type="button" aria-pressed="false" aria-label="Reveal a love note"><span class="reason-card-inner"><span class="reason-front"><b aria-hidden="true">♡</b><small>REVEAL A REASON</small></span><span class="reason-back">You make anywhere feel like home.</span></span></button>
-          <button class="reason-card" type="button" aria-pressed="false" aria-label="Reveal a love note"><span class="reason-card-inner"><span class="reason-front"><b aria-hidden="true">♡</b><small>REVEAL A REASON</small></span><span class="reason-back">You’re kind in all the little ways that matter.</span></span></button>
+      <section class="page" id="story-dates" aria-labelledby="dates-title" hidden>
+        <div class="page-content">
+          <h2 id="dates-title" tabindex="-1">Two days I’ll<br />keep <em>forever.</em></h2>
+          <div class="date-pair">
+            <article class="date-moment">
+              <p class="date-big">31</p>
+              <div><h3>We met</h3><p>October 2026</p></div>
+            </article>
+            <article class="date-moment">
+              <p class="date-big">06</p>
+              <div><h3>We became us</h3><p>November 2026</p></div>
+            </article>
+          </div>
+          <button class="next-button" type="button" data-next>Next: where we met <span aria-hidden="true">→</span></button>
         </div>
       </section>
 
-      <section class="dedication" aria-label="A note for Bartosch">
-        <span class="dedication-heart" aria-hidden="true">♡</span>
-        <p>To Bartosch, <span>my favorite place to find my way back to.</span></p>
-        <span class="dedication-from">YUKI · WITH LOVE</span>
+      <section class="page" id="the-place" aria-labelledby="place-title" hidden>
+        <div class="page-content place-content">
+          <h2 id="place-title" tabindex="-1">Where it<br /><em>started.</em></h2>
+          <div class="place-card">
+            <div class="place-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 42s14-13.2 14-24A14 14 0 0 0 10 18c0 10.8 14 24 14 24Z"/><circle cx="24" cy="18" r="4.5"/></svg></div>
+            <div><h3>Out of the Brew</h3><p>3 Shing Hing St<br />Central, Hong Kong</p></div>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Out%20of%20the%20Brew%2C%203%20Shing%20Hing%20St%2C%20Central%2C%20Hong%20Kong%20Island%2C%20Hong%20Kong" target="_blank" rel="noopener noreferrer">Open map <span aria-hidden="true">↗</span></a>
+          </div>
+          <button class="next-button" type="button" data-next>Next: your letter <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="page" id="letter" aria-labelledby="letter-title" hidden>
+        <div class="page-content letter-content">
+          <h2 id="letter-title" tabindex="-1">A letter,<br /><em>just for you.</em></h2>
+          <button class="letter" id="letter-button" type="button" aria-expanded="false" aria-controls="letter-message">
+            <span class="letter-flap" aria-hidden="true"></span>
+            <span class="letter-seal" aria-hidden="true">♥</span>
+            <span class="letter-hint">Open your letter <span aria-hidden="true">↓</span></span>
+          </button>
+          <article class="letter-message" id="letter-message" tabindex="-1" hidden>
+            <p>Mein Schatzi,</p>
+            <p>Even with miles between us, you make life warmer and feel like home. I treasure every laugh and little moment we share. I can’t wait for what’s ahead. I love you, always.</p>
+            <p class="letter-signoff">All my love,<br /><span>Yuki ♥</span></p>
+          </article>
+          <button class="next-button" type="button" data-next>Next: what I love <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="page reason-page" id="reason-one" aria-labelledby="reason-one-title" hidden>
+        <div class="page-content">
+          <h2 id="reason-one-title" tabindex="-1">One reason<br />I love <em>you.</em></h2>
+          <button class="reason-card" type="button" aria-pressed="false" aria-label="Reveal a reason I love you"><span class="reason-front">Turn this little card <b aria-hidden="true">♡</b></span><span class="reason-back">You make me laugh, even on the longest days.</span></button>
+          <button class="next-button" type="button" data-next>Another reason <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="page reason-page" id="reason-two" aria-labelledby="reason-two-title" hidden>
+        <div class="page-content">
+          <h2 id="reason-two-title" tabindex="-1">Another thing<br />I love <em>about you.</em></h2>
+          <button class="reason-card" type="button" aria-pressed="false" aria-label="Reveal a reason I love you"><span class="reason-front">Turn this little card <b aria-hidden="true">♡</b></span><span class="reason-back">You make anywhere feel like home.</span></button>
+          <button class="next-button" type="button" data-next>One more reason <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="page reason-page" id="reason-three" aria-labelledby="reason-three-title" hidden>
+        <div class="page-content">
+          <h2 id="reason-three-title" tabindex="-1">And one<br />more <em>thing.</em></h2>
+          <button class="reason-card" type="button" aria-pressed="false" aria-label="Reveal a reason I love you"><span class="reason-front">Turn this little card <b aria-hidden="true">♡</b></span><span class="reason-back">You are kind in all the little ways that matter.</span></button>
+          <button class="next-button" type="button" data-next>The last reason <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="page final-page" id="reason-final" aria-labelledby="final-title" hidden>
+        <div class="page-content">
+          <h2 id="final-title" tabindex="-1">And most of all…</h2>
+          <div class="final-heart" aria-hidden="true">♥</div>
+          <p class="final-line">Because you’re <em>you.</em></p>
+          <button class="next-button" type="button" id="restart-button">Back to the beginning <span aria-hidden="true">↺</span></button>
+        </div>
       </section>
     </main>
-
-    <footer class="site-footer">
-      <span>YUKI <i>♥</i> BARTOSCH</span>
-      <span>MADE FOR YOU, AND ONLY YOU</span>
-      <a href="when-we-met.html">TURN THE PAGE <span aria-hidden="true">→</span></a>
-    </footer>
+    <div class="heart-bursts" id="heart-bursts" aria-hidden="true"></div>
     <script src="valentine.js"></script>
   </body>
 </html>

@@ -1,11 +1,12 @@
 # For Bartosch, with love
 
-A small Valentine website from Yuki to Bartosch. It is a static site built with HTML and CSS, so it needs no server, build step, or secret keys.
+A small Valentine story from Yuki to Bartosch. It is a static site built with HTML, CSS, and a little JavaScript, so it needs no build step or secret keys.
 
 ## Pages
 
-- `index.html` is the Valentine landing page.
-- `when-we-met.html` remembers 31 October 2026 at Out of the Brew, 3 Shing Hing St, Central, Hong Kong Island, Hong Kong. Its map and directions use Google Maps.
+- `index.html` is the full-screen, one-page-at-a-time story: home, Valentine question, the dates, where we met, the letter, and four reasons ending with “Because you’re you.”
+- `when-we-met.html` redirects older links to the dates page in the story.
+- The place page links to Out of the Brew, 3 Shing Hing St, Central, Hong Kong Island, Hong Kong in Google Maps.
 
 ## Publish with GitHub Pages
 
