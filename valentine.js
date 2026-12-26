@@ -5,10 +5,31 @@ const letterButton = document.querySelector('#letter');
 const letterMessage = document.querySelector('#letter-message');
 
 function dodgeNoButton() {
-  const range = 115;
-  const x = Math.round((Math.random() * 2 - 1) * range);
-  const y = Math.round((Math.random() * 2 - 1) * 55);
-  noButton.style.transform = `translate(${x}px, ${y}px)`;
+  noButton.style.transition = 'none';
+  noButton.style.transform = 'none';
+  const zone = noButton.closest('.answer-zone').getBoundingClientRect();
+  const yes = yesButton.getBoundingClientRect();
+  const button = noButton.getBoundingClientRect();
+  const maxX = Math.max(0, Math.min(115, button.left - 12, window.innerWidth - button.right - 12));
+  const maxY = Math.max(0, Math.min(54, button.top - zone.top - 8, zone.bottom - button.bottom - 8));
+
+  for (let attempt = 0; attempt < 12; attempt += 1) {
+    const x = Math.round((Math.random() * 2 - 1) * maxX);
+    const y = Math.round((Math.random() * 2 - 1) * maxY);
+    if (Math.abs(x) < 30 && Math.abs(y) < 20) continue;
+    const overlapsYes = button.right + x > yes.left - 8
+      && button.left + x < yes.right + 8
+      && button.bottom + y > yes.top - 8
+      && button.top + y < yes.bottom + 8;
+    if (!overlapsYes) {
+      noButton.style.transform = `translate(${x}px, ${y}px)`;
+      requestAnimationFrame(() => noButton.style.removeProperty('transition'));
+      return;
+    }
+  }
+
+  noButton.style.transform = `translate(${maxX}px, ${-maxY}px)`;
+  requestAnimationFrame(() => noButton.style.removeProperty('transition'));
 }
 
 noButton.addEventListener('pointerenter', dodgeNoButton);
@@ -33,6 +54,7 @@ document.querySelectorAll('.reason-card').forEach((card) => {
   card.addEventListener('click', () => {
     const flipped = card.getAttribute('aria-pressed') === 'true';
     card.setAttribute('aria-pressed', String(!flipped));
+    card.setAttribute('aria-label', flipped ? 'Reveal a love note' : 'Hide this love note');
   });
 });
 
